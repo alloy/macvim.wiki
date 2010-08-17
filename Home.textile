@@ -1,1 +1,32 @@
-Welcome to the macvim wiki!
+h2. How to clone the MacVim repo
+
+First open up Terminal and type:
+
+bc. $ git clone git://github.com/b4winckler/macvim.git
+$ cd macvim
+
+By default you will be on the @master@ branch which is currently based on Vim 7.2.  If you want to beta test the Vim 7.3 code you need to check out the @origin/macvim73@ branch as follows:
+
+bc. $ git checkout -b macvim73 origin/macvim73
+
+
+h2. How to build MacVim
+
+First clone the repo as above, then @configure@ with the flags you want, e.g.:
+
+bc. $ cd src
+$ ./configure --with-features=huge --enable-rubyinterp --enable-pythoninterp --enable-perlinterp --enable-cscope
+
+Once this is finished, build the project:
+
+bc. $ make
+
+The resulting app bundle will reside under @MacVim/build/Release@.  To try it out quickly type:
+
+bc. $ open MacVim/build/Release/MacVim.app
+
+To install MacVim, type
+
+bc. $ open MacVim/build/Release
+
+and drag MacVim icon into your @Applications@ folder.
