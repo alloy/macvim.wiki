@@ -5,10 +5,6 @@ First open up Terminal and type:
 bc. $ git clone git://github.com/b4winckler/macvim.git
 $ cd macvim
 
-By default you will be on the @master@ branch which is currently based on Vim 7.2.  If you want to beta test the Vim 7.3 code you need to check out the @origin/macvim73@ branch as follows:
-
-bc. $ git checkout -b macvim73 origin/macvim73
-
 
 h2. How to build MacVim
 
