@@ -29,4 +29,4 @@ To install MacVim, type
 
 bc. $ open MacVim/build/Release
 
-and drag MacVim icon into your @Applications@ folder.
+and drag the MacVim icon into your @Applications@ folder.
