@@ -17,7 +17,7 @@ Once this is finished, build the project:
 
 bc. $ make
 
-The resulting app bundle will reside under @MacVim/build/Release@.  To try it out quickly type:
+The resulting app bundle will reside under @MacVim/build/Release@.  To try it out quickly, type:
 
 bc. $ open MacVim/build/Release/MacVim.app
 
