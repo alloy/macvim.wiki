@@ -1,19 +1,22 @@
 h2. How to clone the MacVim repo
 
-First open up Terminal and type:
+Open up Terminal and type:
 
 bc. $ git clone git://github.com/b4winckler/macvim.git
-$ cd macvim
 
 
 h2. How to build MacVim
 
 First clone the repo as above, then @configure@ with the flags you want, e.g.:
 
-bc. $ cd src
-$ ./configure --with-features=huge --enable-rubyinterp --enable-pythoninterp --enable-perlinterp --enable-cscope
+bc. $ cd macvim/src
+$ ./configure --with-features=huge \
+              --enable-rubyinterp \
+              --enable-pythoninterp \
+              --enable-perlinterp \
+              --enable-cscope
 
-Once this is finished, build the project:
+Once this has finished, build the project:
 
 bc. $ make
 
