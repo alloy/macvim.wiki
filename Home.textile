@@ -29,3 +29,18 @@ To install MacVim, type
 bc. $ open MacVim/build/Release
 
 and drag the MacVim icon into your @Applications@ folder.
+
+
+h3. Enabling extra features
+
+You can enable extra Vim features by passing the appropriate flags to `configure`.  These are the parameters to `configure` you are most likely to want to enable:
+
+* All standard features: `--with-features=huge`
+* Cscope support: `--enable-cscope`
+* Python interpreter: `--enable-pythoninterp`
+* Ruby interpreter: `--enable-rubyinterp`
+* Perl interpreter: `--enable-perlinterp`
+* Universal binary: `--with-macarchs=ARCHS` (`ARCHS=x86_64,i386,ppc,..`, one or more items in quotation marks separated by spaces)
+* Mac OS X SDK version: `--with-macsdk=VER` (`VER=10.4,10.5,10.6,..`)
+
+To see all available flags, type `./configure --help`.
