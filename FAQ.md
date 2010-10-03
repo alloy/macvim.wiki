@@ -72,12 +72,11 @@ work.)
 
 ### My question is not answered in this FAQ.  Where can I ask for help?
 
-Please consult the [[Troubleshooting]] guide before asking for help!
-
-Post your question to the [vim_mac](http://groups.google.com/group/vim_mac)
-Google Group if it is MacVim related.  General questions about using Vim should
-be posted to the [vim_use](http://groups.google.com/group/vim_use) Google
-Group.
+Please consult the [[Troubleshooting]] guide before asking for help!  After
+doing so you may post your question to the
+[vim_mac](http://groups.google.com/group/vim_mac) Google Group if it is MacVim
+related.  General questions about using Vim should be posted to the
+[vim_use](http://groups.google.com/group/vim_use) Google Group.
 
 Note that you do not need to subscribe to email notifications when signing up
 for either of these groups.  You can read the groups online if you would rather

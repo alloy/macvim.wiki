@@ -1,11 +1,13 @@
-## How to clone the MacVim repo ##
+### How to get the MacVim source code
 
-Open up Terminal and type:
+Open up Terminal and type (this requires that you have Git installed):
 
     $ git clone git://github.com/b4winckler/macvim.git
 
+(If you do not have Git installed you may simply click the "Download Source" button above to download an archive containing the source code.)
 
-## How to build MacVim ##
+
+### How to build MacVim
 
 First clone the repo as above, then `configure` with the flags you want, e.g.:
 
@@ -31,7 +33,7 @@ To install MacVim, type
 and drag the MacVim icon into your `Applications` folder.
 
 
-### Enabling extra features ###
+#### Enabling extra features
 
 You can enable extra Vim features by passing the appropriate flags to `configure`.  These are the parameters to `configure` you are most likely to want to enable:
 
