@@ -14,7 +14,7 @@ Note that the dimensions of the *first* window you open are automatically saved 
 
 Hold down Cmd when clicking the green zoom button.  If you want this to be the default behavior, open Terminal and enter
 
-  $ defaults write org.vim.MacVim MMZoomBoth 1
+    $ defaults write org.vim.MacVim MMZoomBoth 1
 
 
 ### How do I configure Xcode to open files in MacVim?
@@ -43,7 +43,7 @@ Put the script `mvim` which comes bundled with the MacVim download somewhere in 
 
 Add the following line to the file `~/.profile`
 
-  export EDITOR='mvim -f -c "au VimLeave * !open -a Terminal"'
+    export EDITOR='mvim -f -c "au VimLeave * !open -a Terminal"'
 
 The last part ensures that Terminal gets focus again after closing the commit message.
 
