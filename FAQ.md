@@ -14,7 +14,7 @@ Note that the dimensions of the *first* window you open are automatically saved 
 
 Hold down Cmd when clicking the green zoom button.  If you want this to be the default behavior, open Terminal and enter
 
-    $ defaults write org.vim.MacVim MMZoomBoth 1
+  $ defaults write org.vim.MacVim MMZoomBoth 1
 
 
 ### How do I configure Xcode to open files in MacVim?
@@ -34,8 +34,24 @@ Add the line `set go-=T` to your `.gvimrc` file.
 Add the line `set backupcopy=yes` to your `.gvimrc` file.  Type `:h 'backupcopy'` for more information on why this is necessary.
 
 
+### How can I open files from Terminal?
+
+Put the script `mvim` which comes bundled with the MacVim download somewhere in your path.  Type `:h macvim-start` for more information.
+
+
+### How can I use MacVim to edit Git commit messages?
+
+Add the following line to the file `~/.profile`
+
+  export EDITOR='mvim -f -c "au VimLeave * !open -a Terminal"'
+
+The last part ensures that Terminal gets focus again after closing the commit message.
+
+
 ### My question is not answered in this FAQ.  Where can I ask for help?
 
-Post your question to the [vim_mac](http://groups.google.com/group/vim_mac) Google Group if it is MacVim related.  General questions about using Vim should be posted to the [vim_use](http://groups.google.com/group/vim_use).
+Post your question to the [vim_mac](http://groups.google.com/group/vim_mac) Google Group if it is MacVim related.  General questions about using Vim should be posted to the [vim_use](http://groups.google.com/group/vim_use) Google Group.
 
 Note that you do not need to subscribe to email notifications when signing up for this group.  You can read the groups online if you would rather keep your inbox clean.  These groups are moderated so your first post may take up to a day before it arrives to the group (subsequent posts should show up within a few minutes).
+
+Please read the [guidelines](http://groups.google.com/group/vim_use/web/vim-information) before posting to either of these groups.
