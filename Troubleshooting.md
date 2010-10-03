@@ -1,7 +1,7 @@
-This troubleshooting guide lists some common steps to take in order to find the
-source of a problem.
+This troubleshooting guide lists steps to take in order to find the source of
+some common problems.
 
-## Ensure that configuration files are not the cause
+### Ensure that configuration files are not the cause
 
 Quit MacVim, temporarily rename your rc-files and `.vim` directory, then
 restart MacVim and see if the problem persists.  If not, then the problem is in
@@ -11,7 +11,7 @@ some configuration file or a plugin.
 all lines in the config files and uncommenting one line at a time, restarting
 MacVim in between to see if the problem reappeared.)
 
-### Step-by-step instructions:
+#### Step-by-step instructions:
 
 1.  Open Terminal and type:
 
@@ -34,7 +34,7 @@ MacVim in between to see if the problem reappeared.)
         $ mv old.vim .vim
 
 
-## Test the built-in version of Vim
+### Test the built-in version of Vim
 
 If it is not a problem with the GUI itself, then you can see if the problem
 also appears in the version of Vim that ships with Mac OS X. To do so, simply
@@ -43,13 +43,13 @@ reproduce the problem this way then it is not a bug in MacVim. Try asking for
 help on the [vim_use](http://groups.google.com/group/vim_use) Google Group.
 
 
-## Try a newer version of MacVim
+### Try a newer version of MacVim
 
 Download the latest snapshot build of MacVim and see if the problem is still
 there.
 
 
-## Ensure that other rc-files are not the cause
+### Ensure that other rc-files are not the cause
 
 Quit MacVim, temporarily rename all rc-files for whatever shell you are using
 (`.profile`, `.bashrc`, etc.), then restart MacVim and see if the problem
@@ -58,11 +58,11 @@ persists. Exactly which files to rename depends on which shell you are using.
 into a temporary folder.)
 
 
-## Reset the preferences
+### Reset the preferences
 
 Reset the preferences and restart MacVim.
 
-### Step-by-step instructions:
+#### Step-by-step instructions:
 
 1.  Open up Terminal and type (read step 3 first!):
 
