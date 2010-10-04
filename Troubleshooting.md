@@ -38,7 +38,7 @@ MacVim in between to see if the problem reappeared.)
 
 If it is not a problem with the GUI itself, then you can see if the problem
 also appears in the version of Vim that ships with Mac OS X. To do so, simply
-open up Terminal and type vim and try to reproduce the problem. If you can
+open up Terminal and type `vim` and try to reproduce the problem. If you can
 reproduce the problem this way then it is not a bug in MacVim. Try asking for
 help on the [vim_use](http://groups.google.com/group/vim_use) Google Group.
 
