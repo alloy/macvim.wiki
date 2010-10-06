@@ -2,6 +2,8 @@ This page lists changes by snapshot in reverse chronological order since the
 release of MacVim 7.3.  The list itself is not meant to be exhaustive, check
 the commit history to see every change.
 
+The latest snapshot can be downloaded from the [downloads page](http://github.com/b4winckler/macvim/downloads).
+
 ### Snapshot 55
 
 *   Change heuristic for setting the working directory when opening files from
