@@ -2,7 +2,7 @@ This page lists changes by snapshot in reverse chronological order since the
 release of MacVim 7.3.  The list itself is not meant to be exhaustive, check
 the commit history to see every change.
 
-The latest snapshot can be downloaded from the [downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are only available for Mac OS X 10.6+ and do not have support for automatic updating.
+The latest snapshot can be downloaded from the [downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are only available for Mac OS X 10.6+ and do not support automatic updating.
 
 ### Snapshot 55
 
