@@ -75,6 +75,13 @@ Reset the preferences and restart MacVim.
     restore them manually.
 
 
+### Remove MacVim duplicates
+
+Make sure that you only have one copy of MacVim on your computer.  Try
+searching for `MacVim.app` in Spotlight to find all copies, then delete all but
+one.
+
+
 ### Ask for help
 
 Post your question to the [vim_mac](http://groups.google.com/group/vim_mac)
