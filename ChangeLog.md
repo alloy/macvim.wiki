@@ -2,7 +2,22 @@ This page lists changes by snapshot in reverse chronological order since the
 release of MacVim 7.3.  The list itself is not meant to be exhaustive, check
 the commit history to see every change.
 
-The latest snapshot can be downloaded from the [downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are only available for Mac OS X 10.6+ and do not support automatic updating.
+The latest snapshot can be downloaded from the
+[downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are
+only available for Mac OS X 10.6+ and do not support automatic updating.
+
+### Snapshot 56
+
+*   Avoid clearing the command line when resizing a Vim window (fixes problems
+    with Command-T plugin)
+*   Proxy icon is only disabled when _current_ buffer is modified
+*   Fix crash caused by external commands generating non-UTF8 text (Kazuki
+    Sakamoto)
+*   Listen to input source change notifications so CursorIM highlight gets
+    updated properly (Kazuki Sakamoto)
+*   Fix problems with window constraining/cascading when using multiple screens
+*   Entering full screen on startup now uses correct screen
+*   Update to Vim 7.3.087
 
 ### Snapshot 55
 
