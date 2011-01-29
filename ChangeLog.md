@@ -6,6 +6,27 @@ The latest snapshot can be downloaded from the
 [downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are
 only available for Mac OS X 10.6+ and do not support automatic updating.
 
+### Snapshot 57
+
+*   Files opened from command line are added to the MRU (most recently used)
+    files menu.  Pass `--nomru` to avoid adding files to MRU which can be
+    useful e.g. when setting `$EDITOR`.
+*   Now works to immediately enter full screen on startup by adding the line
+    `set fu` to `.gvimrc` 
+*   Monaco 9pt is no longer too narrow in experimental renderer
+*   Double-clicking a search result in Xcode now selects the correct range
+    (currently only works for 8 bit encoded files!)
+*   Add tick box to suppress warning dialog on exit with multiple windows/tabs
+    open
+*   Avoid switching Spaces when entering/leaving full screen
+*   Dragging full screen window across Spaces now works
+*   Don't exit full screen on resolution change or when unplugging an external
+    monitor
+*   Opening new files with a full screen window on another Space no longer
+    causes a new window to open when it shouldn't
+*   Window title of full screen windows is now shown on Window menu
+*   Update to Vim 7.3.107
+
 ### Snapshot 56
 
 *   Avoid clearing the command line when resizing a Vim window (fixes problems
