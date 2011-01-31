@@ -63,11 +63,12 @@ your path.  Type `:h macvim-start` for more information.
 
 Add the following line to the file `~/.profile`:
 
-    export EDITOR='mvim -f -c "au VimLeave * !open -a Terminal"'
+    export EDITOR='mvim -f --nomru -c "au VimLeave * !open -a Terminal"'
 
-The last part ensures that Terminal gets focus again after closing the commit
-message.  (Note that you need to put the `mvim` script in your path for this to
-work.)
+The `--nomru` switch ensures that the commit message is not added to the Most
+Recently Used file menu (_requires_ Snapshot 57 or later). The `-c ..` switch
+ensures that Terminal gets focus again after closing the commit message.  (Note
+that you need to put the `mvim` script in your path for this to work.)
 
 
 ### My question is not answered in this FAQ.  Where can I ask for help?
