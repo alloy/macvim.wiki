@@ -6,6 +6,9 @@ one does not already exist.  Your home folder is the one called `/Users/name`
 where `name` is your login name.  Type `:h vimrc-intro` for more information on
 Vim configuration files.
 
+### How can I change the default font?
+
+Add the line `set guifont=Monaco:h14` to your `.gvimrc` to set Monaco as the default font with a size of 14.
 
 ### How can I set the default size of new windows?
 
