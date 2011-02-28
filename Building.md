@@ -47,3 +47,20 @@ You can enable extra Vim features by passing the appropriate flags to `configure
 *   Mac OS X SDK version: `--with-macsdk=VER` (`VER=10.4,10.5,10.6,..`)
 
 To see all available flags, type `./configure --help`.
+
+
+#### Notes on document icons
+
+The MacVim document icons are generated automatically during the build.  The
+smallest document icon (16x16 pixels) can use a non-stock font called Envy Code
+R which makes it more legible.  In order to use this font you must first
+download it manually as follows (commands should be issued from the `src/`
+folder):
+
+    $ cd MacVim/icons
+    $ make getenvy
+
+The next time you build (make sure to `make clean` first) the custom font will
+be used to build the smallest document icons.
+
+Note that the official build of MacVim uses the Envy Code R font.
