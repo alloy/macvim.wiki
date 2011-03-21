@@ -63,13 +63,14 @@ To build document icons (assuming the cwd is the `src/` directory):
     $ make all
 
 The `make getenvy` step is optional and requires an internet connection.  This
-step downloads the Envy Code R which is then used for 16x16 icons to make them
-more legible.  (The official build of MacVim uses the Envy Code R font.)
+step downloads the Envy Code R font which is then used to generate the 16x16
+icons to make them more legible.  (The official build of MacVim uses the Envy
+Code R font.)
 
 It is also possible to [download document
-icons][https://github.com/downloads/b4winckler/macvim/MacVim-docicon-pack.tbz]
-and unpack them to `src/MacVim/icons` before building if the above step fails
-for some reason.
+icons](https://github.com/downloads/b4winckler/macvim/MacVim-docicon-pack.tbz)
+and unpack them to `src/MacVim/icons` if the automatic generation fails for
+some reason.
 
 Note that document icons must be generated (or downloaded) _before_ building
 MacVim!
