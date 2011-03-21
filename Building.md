@@ -51,16 +51,25 @@ To see all available flags, type `./configure --help`.
 
 #### Notes on document icons
 
-The MacVim document icons are generated automatically during the build.  The
-smallest document icon (16x16 pixels) can use a non-stock font called Envy Code
-R which makes it more legible.  In order to use this font you must first
-download it manually as follows (commands should be issued from the `src/`
-folder):
+Each file type associated with MacVim has an icon representing it.  This is
+called a document icon.  By default MacVim uses a generic document icon for all
+file types, but it is possible to generate individual document icons for each
+associated file type.
+
+To build document icons (assuming the cwd is the `src/` directory):
 
     $ cd MacVim/icons
     $ make getenvy
+    $ make all
 
-The next time you build (make sure to `make clean` first) the custom font will
-be used to build the smallest document icons.
+The `make getenvy` step is optional and requires an internet connection.  This
+step downloads the Envy Code R which is then used for 16x16 icons to make them
+more legible.  (The official build of MacVim uses the Envy Code R font.)
 
-Note that the official build of MacVim uses the Envy Code R font.
+It is also possible to [download document
+icons][https://github.com/downloads/b4winckler/macvim/MacVim-docicon-pack.tbz]
+and unpack them to `src/MacVim/icons` before building if the above step fails
+for some reason.
+
+Note that document icons must be generated (or downloaded) _before_ building
+MacVim!
