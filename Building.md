@@ -2,7 +2,7 @@
 
 Open up Terminal and type (this requires that you have Git installed):
 
-    $ git clone git://github.com/b4winckler/macvim.git
+    $ git clone git://github.com/alloy/macvim.git
 
 (If you do not have Git installed the "Download" button under the "Source" tab lets you download an archive containing the source code.)
 
