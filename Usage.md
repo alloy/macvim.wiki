@@ -1,6 +1,7 @@
 * Set sidebar preferences in the preference dialog.
 * Toggle the browser’s visibility under the `Window` menu, with the `command-shift-d` shortcut, or use the `:maca toggleFileBrowser:` vim action.
 * To move focus to the browser double-click or, by keyboard, use the vim action: `:maca openFileBrowser:`.
+* To select the current file in the browser without opening it if it's closed use the `:maca selectInFileBrowser:` action, or the `:maca revealInFileBrowser:` action which will expand folders as well.
 * Move focus from file browser to text view with the `esc` and `tab` keys.
 * Selecting a file will open it according to your ‘open files from applications’ setting. Use the `alt` key to do the opposite of that setting.
 * Browse with up/down arrow and j/k keys.
