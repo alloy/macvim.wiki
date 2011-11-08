@@ -7,7 +7,7 @@
 * Browse with up/down arrow and j/k keys.
 * Expand/collapse folders with the left/right arrow and h/l keys.
 * Select files with the `enter` key.
-* Right-click, or control-click, for a contextual menu with a list of actions that can be applied to the selection.
+* Right-click, or control-click, for a contextual menu with a list of actions that can be applied to the selection. If you are using the keyboard you can use ctrl-enter.
 * Files and directory paths that match any of the vim [wildignore patterns][wignore] are not shown in the file browser. You might want to try the [gitignore vim plugin][gitignore], if you use git.
 
 [wignore]:http://vimdoc.sourceforge.net/htmldoc/options.html#'wildignore'
